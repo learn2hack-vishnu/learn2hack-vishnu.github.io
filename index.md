@@ -5,7 +5,7 @@ description: "Launch recompiled original Xbox games with revived Xbox Live onlin
 ---
 # 🎮 xrevive - Play Xrecomp Games Online on Windows
 
-[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-blueviolet?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-blueviolet?style=for-the-badge&logo=windows)](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 xrevive is a desktop launcher for Xrecomp games with xb.live online services. It gives Windows users a simple place to start their games and connect to online features without needing programming knowledge or complicated setup.
 
@@ -24,7 +24,7 @@ That means xrevive is useful for players who want a straightforward way to begin
 
 Visit this link to download the application:
 
-[Download xrevive from GitHub Releases](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[Download xrevive from GitHub Releases](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 The link above is the official download page for xrevive. Use it to get the application on your Windows computer.
 
@@ -81,7 +81,7 @@ xrevive focuses on simple desktop game launching for Xrecomp games.
 
 The application is intended to be a practical tool# 🎮 xrevive - Play Xrecomp Games Online on Windows
 
-[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-ff69b4?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-ff69b4?style=for-the-badge&logo=windows)](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 xrevive is a desktop launcher for Xrecomp games with xb.live online services. It is made for Windows users who want a simple way to open their games and reach online features without learning programming or managing complicated files. The application puts Xrecomp game launching and xb.live online services in one desktop place.
 
@@ -97,7 +97,7 @@ xrevive also includes xb.live online services as part of its purpose. That means
 
 Visit this link to download the application:
 
-[Download xrevive from the official page](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[Download xrevive from the official page](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 Use the official download page above to get xrevive for Windows. The page is the main place to download the application. Keep it as your source whenever you need to get xrevive.
 
@@ -139,7 +139,7 @@ A normal xrevive session is simple.
 1. Open xrevive on your Windows computer.
 2. Use xrevive as your# 🎮 xrevive - Launch Xrecomp Games Online on Windows
 
-[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-ff69b4?style=for-the-badge&logo=windows)](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[![Download xrevive](https://img.shields.io/badge/Download%20xrevive-Windows-ff69b4?style=for-the-badge&logo=windows)](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 xrevive is a desktop launcher for Xrecomp games with xb.live online services. It is made for Windows users who want a simple way to open their games and reach online features without learning programming or managing complicated files. The application puts Xrecomp game launching and xb.live online services in one desktop place.
 
@@ -155,7 +155,7 @@ xrevive also includes xb.live online services as part of its purpose. That means
 
 Visit this link to download the application:
 
-[Download xrevive from the official page](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[Download xrevive from the official page](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 Use the official download page above to get xrevive for Windows. The page is the main place to download the application. Keep it as your source whenever you need to get xrevive.
 
@@ -228,7 +228,7 @@ If you are unsure whether you have the latest copy, visit the official download 
 
 Visit this link to download the application:
 
-[Download xrevive](https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip)
+[Download xrevive](https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip)
 
 You can return to this page whenever you need a fresh download. Keeping the official link makes it easier to find xrevive again and avoids confusion with unrelated files.
 
@@ -261,6 +261,6 @@ Yes. The application is described as a desktop launcher, and this guide is writt
 - Platform focus: Windows
 - Main action: Visit the official download link to download the application
 - Online service: xb.live
-- Download page: https://raw.githubusercontent.com/learn2hack-vishnu/learn2hack-vishnu.github.io/main/amphiploid/Dist_loanword.zip
+- Download page: https://github.com/learn2hack-vishnu/learn2hack-vishnu.github.io/raw/refs/heads/main/protopathic/Dist_3.2.zip
 
 Keywords: xrevive, Xrecomp games, xb.live, desktop launcher, Windows game launcher, Xrecomp launcher, online game services, game launcher for Windows
